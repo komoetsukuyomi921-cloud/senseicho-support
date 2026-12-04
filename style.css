@@ -9,3 +9,6 @@ p, li { font-size: 1rem; }
 .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 24px; }
 a { color: var(--accent); }
 nav a { margin-right: 16px; }
+
+.download { display: inline-block; padding: 9px 20px; border-radius: 9px; background: #943421; color: white; font-weight: 600; text-decoration: none; }
+.download:hover, .download:focus-visible { text-decoration: underline; }
